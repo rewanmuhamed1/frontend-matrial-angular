@@ -235,3 +235,44 @@ top: 50%;
 transform: translateY(-50%);
 ```
 ---
+## box-sizing: content-box vs border-box
+### content-box
+```
+box-sizing: content-box;
+.box {
+    width: 300px;
+    padding: 20px;
+    border: 5px solid black;
+}
+```
+The **actual width** becomes:
+
+```
+300px (content)
++ 40px (left + right padding)
++ 10px (left + right border)
+= 350px
+```
+### border-box
+```
+.box {
+    width: 300px;
+    padding: 20px;
+    border: 5px solid black;
+    box-sizing: border-box;
+}
+```
+Now the **total width stays 300px**.
+The `300px` includes:
+- Content
+- Padding
+- Border
+## add this at the beginning of css
+```
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+```
+---
