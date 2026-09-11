@@ -33,6 +33,11 @@ console.log(square(4));
 ```
 ### Callback Functions
 A **callback function** is a function that you **give to another function**, so that the other function can **call it later**.
+Callbacks are widely used in
+- API requests (fetching data)
+- Reading files (Node.js file system)
+- Event listeners (clicks, keyboard inputs)
+- Database queries (retrieving data)
 ```
 function num(n, callback) {
     return callback(n);
@@ -42,7 +47,12 @@ const double = (n) => n * 2;
 
 console.log(num(5, double  ));
 ```
-
+Ex:
+```
+document.getElementById("myButton").addEventListener("click", function () {
+    console.log("Button clicked!");
+});
+```
 ### Rest ...
 ```
 function sum(...numbers) {
@@ -182,3 +192,5 @@ const updatedUser = {
     age: 31
 };
 ```
+
+### Callback Hell (Nested Callbacks)

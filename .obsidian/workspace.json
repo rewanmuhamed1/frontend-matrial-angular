@@ -27,16 +27,100 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "js/Function Type.md",
+                "file": "typeScript/Basic TypeScript.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Function Type"
+              "title": "Basic TypeScript"
+            }
+          },
+          {
+            "id": "d9cd8a347995935b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "angular/template driven form.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "template driven form"
+            }
+          },
+          {
+            "id": "ee2472613fba7df0",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Notes.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Notes"
+            }
+          },
+          {
+            "id": "33c91d8395d11913",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "angular/Reactive Forms.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Reactive Forms"
+            }
+          },
+          {
+            "id": "28eeb8dc5a764d5a",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Array type in FormGroup.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Array type in FormGroup"
+            }
+          },
+          {
+            "id": "fcea0c3f440f547d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "experiences issue.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "experiences issue"
+            }
+          },
+          {
+            "id": "f220c19aeffcf402",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Array type in FormGroup.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Array type in FormGroup"
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 7
       }
     ],
     "direction": "vertical"
@@ -114,7 +198,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "HTML Basic Page.md",
+                "file": "typeScript/Basic TypeScript.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -203,31 +287,43 @@
       "bases:Create new base": false
     }
   },
-  "active": "a1380f84feba8904",
+  "active": "31358562d336a45a",
   "lastOpenFiles": [
-    "js/more about Hoisting & TDZ.md",
-    "js/Introduction.md",
-    "HTML/Forms.md",
-    "css/Tables.md",
-    "HTML/Tables.md",
-    "HTML/HTML Basic Page.md",
-    "js/Function Type.md",
+    "experiences issue.md",
+    "inject vs Constructor.md",
+    "Untitled",
+    "Array type in FormGroup.md",
+    "angular/Reactive Forms.md",
+    "angular/template driven form.md",
+    "nonNullable in angular.md",
+    "Notes.md",
+    "Attachments/Pasted image 20260906213059.png",
+    "typeScript/Basic TypeScript.md",
+    "angular",
+    "Attachments/Pasted image 20260825204140.png",
+    "Attachments/Pasted image 20260825194752.png",
+    "Attachments/Pasted image 20260825191220.png",
+    "Attachments/Pasted image 20260825191042.png",
+    "Attachments/Pasted image 20260825191027.png",
+    "js/1_Introduction.md",
+    "typeScript/db.json.md",
+    "typeScript",
+    "js/3_more about Hoisting & TDZ.md",
+    "js/2_Function Type.md",
+    "js/4_Higher Order Functions.md",
+    "js/Untitled.md",
+    "Attachments/Pasted image 20260823213212.png",
+    "css/2_Tables.md",
+    "HTML/3_Forms.md",
+    "HTML/2_Tables.md",
+    "HTML/1_HTML Basic Page.md",
     "Attachments/Pasted image 20260823094226.png",
     "Attachments/Pasted image 20260823093048.png",
     "Attachments/Pasted image 20260823092908.png",
-    "Attachments/Pasted image 20260823001917.png",
     "js",
-    "Attachments/Pasted image 20260822201044.png",
-    "Attachments/Pasted image 20260822200717.png",
-    "Attachments/Pasted image 20260822200704.png",
-    "Attachments/Pasted image 20260822162907.png",
-    "Attachments/Pasted image 20260822161924.png",
-    "Attachments/Pasted image 20260822153344.png",
-    "css/CSS.md",
+    "css/1_CSS.md",
     "Attachments",
     "Welcome.md",
-    "Notes.md",
-    "Untitled.md",
     "css",
     "HTML",
     "Untitled.canvas",
